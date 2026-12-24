@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi all, I'm Hicjim208 🧠
 
-<!--
-**Hicjim208/Hicjim208** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer who enjoys language learning
 
-Here are some ideas to get you started:
+I'm a software engineer. Making bits behave. Writing from Salzburg Austria.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A few things about me
+
+- 💬 Ask me about developer tooling
+- 🔭 Currently building a Rust rewrite of something
+
+## When I'm not coding
+
+- Big on drums
+- Always up for a good book recommendation
+
+## Toolbox
+
+- TypeScript & React, Kotlin, Kotlin & Android, Zig, Python & PyTorch, JavaScript & Node.js, JavaScript & React
+
+## Right now
+
+- 🔨 Building a self-hosted dashboard
+- 🧪 Exploring automation
+- 📚 Learning Python and Elixir
+
+## Curious about
+
+- web performance
+- Python
+- web performance
+
+_Thanks for stopping by!_
